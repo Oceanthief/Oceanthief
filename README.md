@@ -17,7 +17,7 @@ Antes de analisar um número financeiro, eu já o produzia: sei de onde ele vem 
 **Onde mais**
 [Portfólio](https://oceanthief.github.io/victor-ramos-site/) ·
 [Datasets no Kaggle](https://www.kaggle.com/ramostherunning) ·
-[LinkedIn](https://www.linkedin.com/in/victor-ramos-alves-de-matos-1b3007116/)
+[LinkedIn](https://www.linkedin.com/in/victor-ramos-alves-de-matos/)
 
 <sub>EN — Data & Business Analytics from Brazil. In accounting since 2019, now turning business data into
 analysis and automation with SQL, Python and Power BI. [Portfolio (English)](https://oceanthief.github.io/victor-ramos-site/en/)</sub>
