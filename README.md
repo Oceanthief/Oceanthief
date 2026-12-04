@@ -1,6 +1,6 @@
 ### Victor Ramos — Data & Business Analytics
 
-Juiz de Fora, MG · na contabilidade desde 2018 · pós-graduando em Ciência de Dados e em Engenharia de Dados
+Juiz de Fora, MG · na contabilidade desde 2019 · contador com CRC-MG ativo
 
 Transformo dados de negócio em análises e automações com **SQL, Python e Power BI**.
 Antes de analisar um número financeiro, eu já o produzia: sei de onde ele vem e onde ele quebra.
@@ -19,5 +19,5 @@ Antes de analisar um número financeiro, eu já o produzia: sei de onde ele vem 
 [Datasets no Kaggle](https://www.kaggle.com/ramostherunning) ·
 [LinkedIn](https://www.linkedin.com/in/victor-ramos-alves-de-matos-1b3007116/)
 
-<sub>EN — Data & Business Analytics from Brazil. In accounting since 2018, now turning business data into
+<sub>EN — Data & Business Analytics from Brazil. In accounting since 2019, now turning business data into
 analysis and automation with SQL, Python and Power BI. [Portfolio (English)](https://oceanthief.github.io/victor-ramos-site/en/)</sub>
